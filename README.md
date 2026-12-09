@@ -1,6 +1,6 @@
 # apiverket — Official Python SDK for Swedish Government & Public Data APIs
 
-Zero-dependency Python client for **[Apiverket](https://apiverket.se/en)** — one unified JSON REST API covering **46 Swedish government agencies and public data sources** (`280+` GET endpoints) with preserved agency attribution (`meta.sources`).
+Zero-dependency Python client for **[Apiverket](https://apiverket.se/en)** — one unified JSON REST API covering **46 Swedish public data sources (30+ government agencies and open registries, `280+` GET endpoints)** with preserved agency attribution (`meta.sources`).
 
 Try every endpoint immediately with **zero signup** using the built-in public sandbox key (`sk_test_demo`), then switch to a free or production API key from [apiverket.se/login](https://apiverket.se/login).
 
@@ -38,7 +38,7 @@ elevation = client.get("/v1/geo/elevation", {"lat": 59.3293, "lon": 18.0686})
 print(elevation.data)
 ```
 
-## Covered Swedish Government Agencies & Data Sources (46+)
+## Covered Swedish Public Data Sources & Government Agencies (46 Sources / 30+ Agencies)
 
 | Agency / Source | Common Python Call | Documentation |
 | --- | --- | --- |
